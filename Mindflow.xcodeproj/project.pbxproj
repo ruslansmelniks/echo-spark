@@ -1,0 +1,291 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		69E3A75CF536EA068C618084 /* Memo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D95B5C5491A5CFBA23C6B8C /* Memo.swift */; };
+		6AB5B4DE35EB792CB60B3722 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D613D7824A59753D717F42E /* AppState.swift */; };
+		77B4EAA49E8FBFB5F0522D57 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1421C3854B75E0E4FDC0F7DE /* SettingsView.swift */; };
+		A34552F806E9B39AB9BA732E /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9B675AD8B3BEAB33A9EA1F54 /* LaunchScreen.storyboard */; };
+		AAF522A48873DA3871F2D49A /* SupabaseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F6DD594B3914991FE5C0759 /* SupabaseClient.swift */; };
+		B123F4AC4C15488D4A8FE567 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 838933090A159DB694AB01DB /* Colors.swift */; };
+		C15734C21D3FA8D654420DCB /* RecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 922B2004402F915AE91C0FDE /* RecordView.swift */; };
+		C4D77594B20A1CDFE598CB4F /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C4A96A2C73F4CD5C1176F3C /* MainTabView.swift */; };
+		C99EC167040946A552271491 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DD5588BBD699F380490F15EF /* Assets.xcassets */; };
+		D12349D0DCC73EE7861F649F /* MemoMuseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F4F34509A552071BFF2A468 /* MemoMuseApp.swift */; };
+		D19F88BD133900DC460F15D7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD7F04D173F643DDA9793459 /* ContentView.swift */; };
+		FA286A9EAFE171413E597DC4 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8683688AFD49C41134D60E21 /* LibraryView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0207AF813E632E88FDB84D83 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		1421C3854B75E0E4FDC0F7DE /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1F4F34509A552071BFF2A468 /* MemoMuseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoMuseApp.swift; sourceTree = "<group>"; };
+		3C4A96A2C73F4CD5C1176F3C /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		3D95B5C5491A5CFBA23C6B8C /* Memo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Memo.swift; sourceTree = "<group>"; };
+		6F6DD594B3914991FE5C0759 /* SupabaseClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseClient.swift; sourceTree = "<group>"; };
+		7D613D7824A59753D717F42E /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		7DCF0AA45DD6351825FEAE04 /* Mindflow.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Mindflow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		838933090A159DB694AB01DB /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		8683688AFD49C41134D60E21 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		922B2004402F915AE91C0FDE /* RecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordView.swift; sourceTree = "<group>"; };
+		AD7F04D173F643DDA9793459 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		DD5588BBD699F380490F15EF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FAE1A035414873F8A1A338CC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2058D20EB5E467A6B2E263AC /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				1421C3854B75E0E4FDC0F7DE /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		20BCD2F5A31EE5B362E9723E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6F6DD594B3914991FE5C0759 /* SupabaseClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2D28E4FACFC079308B72D744 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3C4A96A2C73F4CD5C1176F3C /* MainTabView.swift */,
+				A4D69E1F9FE63403EE6A403B /* Library */,
+				73591B6D839B88725A56A126 /* Record */,
+				2058D20EB5E467A6B2E263AC /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4647FB4FF6D449DB3A707A05 = {
+			isa = PBXGroup;
+			children = (
+				BF9F0228DDEE11D9786A5013 /* have-realm */,
+				594434AF0CE253A4A3ECB0A3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		594434AF0CE253A4A3ECB0A3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7DCF0AA45DD6351825FEAE04 /* Mindflow.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5BD0CA46BDB4F558B51EBB0E /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				838933090A159DB694AB01DB /* Colors.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		73591B6D839B88725A56A126 /* Record */ = {
+			isa = PBXGroup;
+			children = (
+				922B2004402F915AE91C0FDE /* RecordView.swift */,
+			);
+			path = Record;
+			sourceTree = "<group>";
+		};
+		94ED3FF18D07CA072D5B51B7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7D613D7824A59753D717F42E /* AppState.swift */,
+				3D95B5C5491A5CFBA23C6B8C /* Memo.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A4D69E1F9FE63403EE6A403B /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				8683688AFD49C41134D60E21 /* LibraryView.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		BF9F0228DDEE11D9786A5013 /* have-realm */ = {
+			isa = PBXGroup;
+			children = (
+				DD5588BBD699F380490F15EF /* Assets.xcassets */,
+				AD7F04D173F643DDA9793459 /* ContentView.swift */,
+				FAE1A035414873F8A1A338CC /* Info.plist */,
+				9B675AD8B3BEAB33A9EA1F54 /* LaunchScreen.storyboard */,
+				1F4F34509A552071BFF2A468 /* MemoMuseApp.swift */,
+				94ED3FF18D07CA072D5B51B7 /* Models */,
+				20BCD2F5A31EE5B362E9723E /* Services */,
+				5BD0CA46BDB4F558B51EBB0E /* Theme */,
+				2D28E4FACFC079308B72D744 /* Views */,
+			);
+			path = "have-realm";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		67C5CBAE48E82C535B9C01FE /* Mindflow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0580BE3D9797F29CBD7EB885 /* Build configuration list for PBXNativeTarget "Mindflow" */;
+			buildPhases = (
+				D18DDD8A4CA3BAC0AD3187C8 /* Sources */,
+				3A9B2081CEFDF19D28B1E642 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Mindflow;
+			packageProductDependencies = (
+			);
+			productName = Mindflow;
+			productReference = 7DCF0AA45DD6351825FEAE04 /* Mindflow.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		838930B5499B28FF235F0DD1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 099ADAAC986D178268801A5A /* Build configuration list for PBXProject "Mindflow" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4647FB4FF6D449DB3A707A05;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				67C5CBAE48E82C535B9C01FE /* Mindflow */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3A9B2081CEFDF19D28B1E642 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C99EC167040946A552271491 /* Assets.xcassets in Resources */,
+				A34552F806E9B39AB9BA732E /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D18DDD8A4CA3BAC0AD3187C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6AB5B4DE35EB792CB60B3722 /* AppState.swift in Sources */,
+				B123F4AC4C15488D4A8FE567 /* Colors.swift in Sources */,
+				D19F88BD133900DC460F15D7 /* ContentView.swift in Sources */,
+				FA286A9EAFE171413E597DC4 /* LibraryView.swift in Sources */,
+				C4D77594B20A1CDFE598CB4F /* MainTabView.swift in Sources */,
+				69E3A75CF536EA068C618084 /* Memo.swift in Sources */,
+				D12349D0DCC73EE7861F649F /* MemoMuseApp.swift in Sources */,
+				C15734C21D3FA8D654420DCB /* RecordView.swift in Sources */,
+				77B4EAA49E8FBFB5F0522D57 /* SettingsView.swift in Sources */,
+				AAF522A48873DA3871F2D49A /* SupabaseClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		9B675AD8B3BEAB33A9EA1F54 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0207AF813E632E88FDB84D83 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		12C778B6F7833FD2A484A86E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mindflow.app;
+				PRODUCT_NAME = Mindflow;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		1B73B4FB966830E6F6E0B082 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "have-realm/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+		7332BBA35178123EF64BF6B8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mindflow.app;
+				PRODUCT_NAME = Mindflow;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E8CF08CBA4AE560AB2C869B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "have-realm/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0580BE3D9797F29CBD7EB885 /* Build configuration list for PBXNativeTarget "Mindflow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B73B4FB966830E6F6E0B082 /* Debug */,
+				E8CF08CBA4AE560AB2C869B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		099ADAAC986D178268801A5A /* Build configuration list for PBXProject "Mindflow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7332BBA35178123EF64BF6B8 /* Debug */,
+				12C778B6F7833FD2A484A86E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 838930B5499B28FF235F0DD1 /* Project object */;
+}

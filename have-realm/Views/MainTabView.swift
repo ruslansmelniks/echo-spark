@@ -5,30 +5,24 @@ struct MainTabView: View {
     
     var body: some View {
         TabView(selection: $selectedTab) {
-            HomeView()
+            RecordView()
                 .tabItem {
-                    Label("Home", systemImage: "house.fill")
+                    Label("Record", systemImage: "mic.fill")
                 }
                 .tag(0)
             
-            MemosListView()
+            LibraryView()
                 .tabItem {
-                    Label("Memos", systemImage: "note.text")
+                    Label("My Library", systemImage: "books.vertical.fill")
                 }
                 .tag(1)
             
-            FavoritesView()
+            SettingsView()
                 .tabItem {
-                    Label("Favorites", systemImage: "star.fill")
+                    Label("Settings", systemImage: "gearshape.fill")
                 }
                 .tag(2)
-            
-            ProfileView()
-                .tabItem {
-                    Label("Profile", systemImage: "person.fill")
-                }
-                .tag(3)
         }
-        .tint(Color("AccentColor"))
+        .tint(Color.coral)
     }
 }
