@@ -26,3 +26,8 @@ struct MainTabView: View {
         .tint(Color.coral)
     }
 }
+
+#Preview {
+    MainTabView()
+        .environmentObject(AppState())
+}

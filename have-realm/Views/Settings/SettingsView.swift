@@ -193,3 +193,8 @@ struct SettingsView: View {
         .padding(.top, 20)
     }
 }
+
+#Preview {
+    SettingsView()
+        .environmentObject(AppState())
+}

@@ -200,3 +200,8 @@ struct RecordView: View {
         // TODO: Stop recording and process
     }
 }
+
+#Preview {
+    RecordView()
+        .environmentObject(AppState())
+}

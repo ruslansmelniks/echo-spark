@@ -7,3 +7,8 @@ struct ContentView: View {
         MainTabView()
     }
 }
+
+#Preview {
+    ContentView()
+        .environmentObject(AppState())
+}

@@ -122,6 +122,11 @@ struct LibraryView: View {
     }
 }
 
+#Preview {
+    LibraryView()
+        .environmentObject(AppState())
+}
+
 struct MemoCardView: View {
     let memo: Memo
     
