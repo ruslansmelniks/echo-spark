@@ -1,0 +1,195 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		22F8FF9542D1DB93913ED67E /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 69BC4941C867445A7A24C4DB /* LaunchScreen.storyboard */; };
+		637327079BDD351470FDD6FF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E2E8E546FF5F22645DE69E41 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1AF4A5F414A32B902D275CFF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		46795622557BE0DD47401963 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		E2E8E546FF5F22645DE69E41 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E94CCBEA85EC406DD1FDA933 /* have-realm.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "have-realm.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		5A28294D02C885C2453DB4EE = {
+			isa = PBXGroup;
+			children = (
+				CC22E857130D88F608C65337 /* have-realm */,
+				985CFAB3CC3D2E125CA16E02 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		985CFAB3CC3D2E125CA16E02 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E94CCBEA85EC406DD1FDA933 /* have-realm.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CC22E857130D88F608C65337 /* have-realm */ = {
+			isa = PBXGroup;
+			children = (
+				E2E8E546FF5F22645DE69E41 /* Assets.xcassets */,
+				1AF4A5F414A32B902D275CFF /* Info.plist */,
+				69BC4941C867445A7A24C4DB /* LaunchScreen.storyboard */,
+			);
+			path = "have-realm";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7F5FD08428F800E7F83699BF /* have-realm */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 856B079B4E7DAB992645E291 /* Build configuration list for PBXNativeTarget "have-realm" */;
+			buildPhases = (
+				DC112263BAD5EA0AC6334222 /* Sources */,
+				F3CCC9648BDE251312EA6474 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "have-realm";
+			packageProductDependencies = (
+			);
+			productName = "have-realm";
+			productReference = E94CCBEA85EC406DD1FDA933 /* have-realm.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		86924CAA0BC89EDCAD1ADD6A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 88E214A1E0850EDB5BF1ED1C /* Build configuration list for PBXProject "have-realm" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5A28294D02C885C2453DB4EE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7F5FD08428F800E7F83699BF /* have-realm */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F3CCC9648BDE251312EA6474 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				637327079BDD351470FDD6FF /* Assets.xcassets in Resources */,
+				22F8FF9542D1DB93913ED67E /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DC112263BAD5EA0AC6334222 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		69BC4941C867445A7A24C4DB /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				46795622557BE0DD47401963 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		34185E5C21BD9F2B7E1DD411 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "have-realm/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+		61975A1E5D0B4FFF28A46B47 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "have-realm/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Release;
+		};
+		F40FE002CCE56DD3AD73A771 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.haverealm;
+				PRODUCT_NAME = "have-realm";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F49DB4EE76B2AEB426B8731F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.haverealm;
+				PRODUCT_NAME = "have-realm";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		856B079B4E7DAB992645E291 /* Build configuration list for PBXNativeTarget "have-realm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				34185E5C21BD9F2B7E1DD411 /* Debug */,
+				61975A1E5D0B4FFF28A46B47 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		88E214A1E0850EDB5BF1ED1C /* Build configuration list for PBXProject "have-realm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F40FE002CCE56DD3AD73A771 /* Debug */,
+				F49DB4EE76B2AEB426B8731F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 86924CAA0BC89EDCAD1ADD6A /* Project object */;
+}
