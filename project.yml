@@ -1,18 +1,18 @@
-name: Mindflow
+name: EchoSpark
 options:
-  bundleIdPrefix: com.mindflow
+  bundleIdPrefix: com.echospark
   developmentLanguage: en
 
 settings:
   base:
-    PRODUCT_BUNDLE_IDENTIFIER: com.mindflow.app
-    PRODUCT_NAME: Mindflow
+    PRODUCT_BUNDLE_IDENTIFIER: com.echospark.app
+    PRODUCT_NAME: EchoSpark
     SWIFT_VERSION: 5.0
     MARKETING_VERSION: 1.0
     CURRENT_PROJECT_VERSION: 1
 
 targets:
-  Mindflow:
+  EchoSpark:
     type: application
     platform: iOS
     deploymentTarget: '17.0'
@@ -43,12 +43,12 @@ targets:
           - UIInterfaceOrientationPortraitUpsideDown
           - UIInterfaceOrientationLandscapeLeft
           - UIInterfaceOrientationLandscapeRight
-        NSMicrophoneUsageDescription: "Mindflow needs access to your microphone to record voice memos"
-        NSPhotoLibraryUsageDescription: "Mindflow needs access to your photos to set profile pictures"
+        NSMicrophoneUsageDescription: "EchoSpark needs access to your microphone to record voice memos"
+        NSPhotoLibraryUsageDescription: "EchoSpark needs access to your photos to set profile pictures"
     schemes:
-      - name: Mindflow
+      - name: EchoSpark
         build:
           targets:
-            Mindflow: all
+            EchoSpark: all
         run:
           config: Debug

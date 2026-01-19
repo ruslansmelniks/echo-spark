@@ -23,9 +23,9 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Mindflow needs access to your microphone to record voice memos</string>
+	<string>EchoSpark needs access to your microphone to record voice memos</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Mindflow needs access to your photos to set profile pictures</string>
+	<string>EchoSpark needs access to your photos to set profile pictures</string>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>
