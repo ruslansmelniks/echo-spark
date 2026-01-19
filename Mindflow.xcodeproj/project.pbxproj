@@ -25,22 +25,15 @@
 		0207AF813E632E88FDB84D83 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		1421C3854B75E0E4FDC0F7DE /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		1F4F34509A552071BFF2A468 /* MemoMuseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoMuseApp.swift; sourceTree = "<group>"; };
-		245C311AA26C1E3A9DFB1842 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
-		3102792ECD56DA2250EA6B66 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		3C4A96A2C73F4CD5C1176F3C /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
 		3D95B5C5491A5CFBA23C6B8C /* Memo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Memo.swift; sourceTree = "<group>"; };
-		3E25755E41E1495B5F06CAEF /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
-		632AD926B8BB66BDFE75BA67 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		6F6DD594B3914991FE5C0759 /* SupabaseClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseClient.swift; sourceTree = "<group>"; };
-		712313F497161B37730A3C78 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		7D613D7824A59753D717F42E /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
 		7DCF0AA45DD6351825FEAE04 /* Mindflow.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Mindflow.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		838933090A159DB694AB01DB /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
 		8683688AFD49C41134D60E21 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
 		922B2004402F915AE91C0FDE /* RecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordView.swift; sourceTree = "<group>"; };
 		AD7F04D173F643DDA9793459 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		BDAA397D43CB72D64ECEDF60 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
-		D852012EE77B46F46B9BCAF5 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		DD5588BBD699F380490F15EF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		FAE1A035414873F8A1A338CC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -66,26 +59,11 @@
 			isa = PBXGroup;
 			children = (
 				3C4A96A2C73F4CD5C1176F3C /* MainTabView.swift */,
-				CCD99F6941CB21BBE3CF58CD /* Components */,
-				7A6182B6EF0E063448CD405A /* Favorites */,
-				38A0E2E35C5A0C750F12C491 /* Home */,
 				A4D69E1F9FE63403EE6A403B /* Library */,
-				E801A4F5CACC144DA03F2B35 /* Memos */,
-				AA533D11F344D3CED2E830EA /* NewMemo */,
-				A67847B1621D0FB0B6B2EF8C /* Onboarding */,
-				BB6A3D56119FFAF8F45B1865 /* Profile */,
 				73591B6D839B88725A56A126 /* Record */,
 				2058D20EB5E467A6B2E263AC /* Settings */,
 			);
 			path = Views;
-			sourceTree = "<group>";
-		};
-		38A0E2E35C5A0C750F12C491 /* Home */ = {
-			isa = PBXGroup;
-			children = (
-				632AD926B8BB66BDFE75BA67 /* .gitkeep */,
-			);
-			path = Home;
 			sourceTree = "<group>";
 		};
 		4647FB4FF6D449DB3A707A05 = {
@@ -120,14 +98,6 @@
 			path = Record;
 			sourceTree = "<group>";
 		};
-		7A6182B6EF0E063448CD405A /* Favorites */ = {
-			isa = PBXGroup;
-			children = (
-				3E25755E41E1495B5F06CAEF /* .gitkeep */,
-			);
-			path = Favorites;
-			sourceTree = "<group>";
-		};
 		94ED3FF18D07CA072D5B51B7 /* Models */ = {
 			isa = PBXGroup;
 			children = (
@@ -145,30 +115,6 @@
 			path = Library;
 			sourceTree = "<group>";
 		};
-		A67847B1621D0FB0B6B2EF8C /* Onboarding */ = {
-			isa = PBXGroup;
-			children = (
-				245C311AA26C1E3A9DFB1842 /* .gitkeep */,
-			);
-			path = Onboarding;
-			sourceTree = "<group>";
-		};
-		AA533D11F344D3CED2E830EA /* NewMemo */ = {
-			isa = PBXGroup;
-			children = (
-				3102792ECD56DA2250EA6B66 /* .gitkeep */,
-			);
-			path = NewMemo;
-			sourceTree = "<group>";
-		};
-		BB6A3D56119FFAF8F45B1865 /* Profile */ = {
-			isa = PBXGroup;
-			children = (
-				D852012EE77B46F46B9BCAF5 /* .gitkeep */,
-			);
-			path = Profile;
-			sourceTree = "<group>";
-		};
 		BF9F0228DDEE11D9786A5013 /* have-realm */ = {
 			isa = PBXGroup;
 			children = (
@@ -183,22 +129,6 @@
 				2D28E4FACFC079308B72D744 /* Views */,
 			);
 			path = "have-realm";
-			sourceTree = "<group>";
-		};
-		CCD99F6941CB21BBE3CF58CD /* Components */ = {
-			isa = PBXGroup;
-			children = (
-				BDAA397D43CB72D64ECEDF60 /* .gitkeep */,
-			);
-			path = Components;
-			sourceTree = "<group>";
-		};
-		E801A4F5CACC144DA03F2B35 /* Memos */ = {
-			isa = PBXGroup;
-			children = (
-				712313F497161B37730A3C78 /* .gitkeep */,
-			);
-			path = Memos;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
