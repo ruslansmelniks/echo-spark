@@ -7,24 +7,79 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0CA965367FFD17E74081E78D /* MemoCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA9885A1DDA60A2A22CB3EE0 /* MemoCardView.swift */; };
+		119E14124A1953EAE6F7C735 /* NewMemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0328B1FC0AB9578FAD2E18B /* NewMemoView.swift */; };
 		22F8FF9542D1DB93913ED67E /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 69BC4941C867445A7A24C4DB /* LaunchScreen.storyboard */; };
+		2E72B31DDA5C5F91B6C25316 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1965C4EE7B6D9D7A58747BBD /* AppState.swift */; };
+		407397DE2F43BABFCFB8339D /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B5DDA40F5643710F0A20A50 /* FavoritesView.swift */; };
+		420FA3EAD5655A884D4AC5E0 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D34E37B277DF4528AAD6587C /* OnboardingView.swift */; };
+		4C9C558C8B8E711B32E979AE /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3169B85785E663FC91DABC64 /* ProfileView.swift */; };
 		637327079BDD351470FDD6FF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E2E8E546FF5F22645DE69E41 /* Assets.xcassets */; };
+		8EBE6EB2C7ABD96789EB8B52 /* MemosListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0305874DB3A82EC09F851143 /* MemosListView.swift */; };
+		C4761A511E71BEA243871CD7 /* MemoMuseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D2490E5A4CAFDA661A60773 /* MemoMuseApp.swift */; };
+		DDF23792E9B6E0681C555EB9 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC9995BED2F92B1ADA973CDA /* MainTabView.swift */; };
+		DEE9598832F720537C62093E /* Memo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35FA86E329BD6FDF69C755AD /* Memo.swift */; };
+		E756D716DD2CA57B706F32C5 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64947E778CB68340B277D69E /* HomeView.swift */; };
+		F2BF1A2864CE42BB0283BA23 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCB1245E7DADA13C154E27FD /* ContentView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0305874DB3A82EC09F851143 /* MemosListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemosListView.swift; sourceTree = "<group>"; };
+		1965C4EE7B6D9D7A58747BBD /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
 		1AF4A5F414A32B902D275CFF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		1B5DDA40F5643710F0A20A50 /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+		3169B85785E663FC91DABC64 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		35FA86E329BD6FDF69C755AD /* Memo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Memo.swift; sourceTree = "<group>"; };
 		46795622557BE0DD47401963 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		5D2490E5A4CAFDA661A60773 /* MemoMuseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoMuseApp.swift; sourceTree = "<group>"; };
+		64947E778CB68340B277D69E /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B0328B1FC0AB9578FAD2E18B /* NewMemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewMemoView.swift; sourceTree = "<group>"; };
+		BA9885A1DDA60A2A22CB3EE0 /* MemoCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoCardView.swift; sourceTree = "<group>"; };
+		D34E37B277DF4528AAD6587C /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		DC9995BED2F92B1ADA973CDA /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
 		E2E8E546FF5F22645DE69E41 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		E94CCBEA85EC406DD1FDA933 /* have-realm.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "have-realm.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FCB1245E7DADA13C154E27FD /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
+		31C0D33529BA1D6859439358 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DC9995BED2F92B1ADA973CDA /* MainTabView.swift */,
+				B9D33C3C0CF12A464DB8A5BE /* Components */,
+				DF53A2DEA99EC6AFD6896735 /* Favorites */,
+				60CF8AB593E0C21F8F3C2C38 /* Home */,
+				AB0C5E4978FBD846A25021F2 /* Memos */,
+				FC2F12F645A47EFDAF67B4C2 /* NewMemo */,
+				CE8BD4242217EE3AD8D84FAB /* Onboarding */,
+				767089FFE94FD8758C833423 /* Profile */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
 		5A28294D02C885C2453DB4EE = {
 			isa = PBXGroup;
 			children = (
 				CC22E857130D88F608C65337 /* have-realm */,
 				985CFAB3CC3D2E125CA16E02 /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		60CF8AB593E0C21F8F3C2C38 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				64947E778CB68340B277D69E /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		767089FFE94FD8758C833423 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				3169B85785E663FC91DABC64 /* ProfileView.swift */,
+			);
+			path = Profile;
 			sourceTree = "<group>";
 		};
 		985CFAB3CC3D2E125CA16E02 /* Products */ = {
@@ -35,14 +90,67 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		AB0C5E4978FBD846A25021F2 /* Memos */ = {
+			isa = PBXGroup;
+			children = (
+				0305874DB3A82EC09F851143 /* MemosListView.swift */,
+			);
+			path = Memos;
+			sourceTree = "<group>";
+		};
+		B9D33C3C0CF12A464DB8A5BE /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				BA9885A1DDA60A2A22CB3EE0 /* MemoCardView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
 		CC22E857130D88F608C65337 /* have-realm */ = {
 			isa = PBXGroup;
 			children = (
 				E2E8E546FF5F22645DE69E41 /* Assets.xcassets */,
+				FCB1245E7DADA13C154E27FD /* ContentView.swift */,
 				1AF4A5F414A32B902D275CFF /* Info.plist */,
 				69BC4941C867445A7A24C4DB /* LaunchScreen.storyboard */,
+				5D2490E5A4CAFDA661A60773 /* MemoMuseApp.swift */,
+				CE78AA2D87C7D68500A2DE83 /* Models */,
+				31C0D33529BA1D6859439358 /* Views */,
 			);
 			path = "have-realm";
+			sourceTree = "<group>";
+		};
+		CE78AA2D87C7D68500A2DE83 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1965C4EE7B6D9D7A58747BBD /* AppState.swift */,
+				35FA86E329BD6FDF69C755AD /* Memo.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CE8BD4242217EE3AD8D84FAB /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				D34E37B277DF4528AAD6587C /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		DF53A2DEA99EC6AFD6896735 /* Favorites */ = {
+			isa = PBXGroup;
+			children = (
+				1B5DDA40F5643710F0A20A50 /* FavoritesView.swift */,
+			);
+			path = Favorites;
+			sourceTree = "<group>";
+		};
+		FC2F12F645A47EFDAF67B4C2 /* NewMemo */ = {
+			isa = PBXGroup;
+			children = (
+				B0328B1FC0AB9578FAD2E18B /* NewMemoView.swift */,
+			);
+			path = NewMemo;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -111,6 +219,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2E72B31DDA5C5F91B6C25316 /* AppState.swift in Sources */,
+				F2BF1A2864CE42BB0283BA23 /* ContentView.swift in Sources */,
+				407397DE2F43BABFCFB8339D /* FavoritesView.swift in Sources */,
+				E756D716DD2CA57B706F32C5 /* HomeView.swift in Sources */,
+				DDF23792E9B6E0681C555EB9 /* MainTabView.swift in Sources */,
+				DEE9598832F720537C62093E /* Memo.swift in Sources */,
+				0CA965367FFD17E74081E78D /* MemoCardView.swift in Sources */,
+				C4761A511E71BEA243871CD7 /* MemoMuseApp.swift in Sources */,
+				8EBE6EB2C7ABD96789EB8B52 /* MemosListView.swift in Sources */,
+				119E14124A1953EAE6F7C735 /* NewMemoView.swift in Sources */,
+				420FA3EAD5655A884D4AC5E0 /* OnboardingView.swift in Sources */,
+				4C9C558C8B8E711B32E979AE /* ProfileView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
